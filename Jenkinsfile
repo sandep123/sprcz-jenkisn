@@ -1,4 +1,4 @@
-@Library('Shared')_
+aLibrary('Shared')_
 pipeline{
     agent { label 'dev-server'}
     
